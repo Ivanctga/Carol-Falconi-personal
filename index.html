@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Personal trainer especializada em transformação corporal, treinos personalizados e acompanhamento nutricional. Agende sua consulta gratuita agora.">
+    <meta name="keywords"
+        content="personal trainer, treino personalizado, transformação corporal, emagrecimento, musculação, fitness">
+    <meta name="author" content="Carol Falconi">
+    <meta name="theme-color" content="#0d1b2a">
+    <meta property="og:title" content="Carol Falconi | Personal Trainer">
+    <meta property="og:description"
+        content="Transforme seu corpo, transforme sua vida. Treinos personalizados com metodologia comprovada.">
+    <meta property="og:type" content="website">
+
+    <title>Carol Falconi | Personal Trainer — Transforme Seu Corpo, Transforme Sua Vida</title>
+
+    <!-- Google Fonts - Otimizado -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome via Google Fonts (mais confiável) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Font+Awesome+6+Free:wght@400;900&display=swap"
+        crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Font+Awesome+6+Brands:wght@400;900&display=swap" crossorigin>
+
+    <!-- Font Awesome 6.5.2 - Fallback CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css?v=2024"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Fallback Font Awesome via Google Fonts (se CDN falhar) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/img/iconCarol.png" type="image/x-icon">
+
+    <!-- CSS Modular -->
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" as="style" href="assets/css/base.css">
+    <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=900&q=85&auto=format&fit=crop">
+</head>
+
+<body>
+
+    <!-- ────────────────────────────────────────────────── -->
+    <!-- NAVIGATION BAR -->
+    <!-- ────────────────────────────────────────────────── -->
+    <header id="navbar" class="navbar" role="banner">
+        <div class="navbar-container">
+            <!-- Logo -->
+            <a href="#" class="navbar-logo" aria-label="Carol Falconi Personal Trainer - Página inicial">
+                <span class="logo-text">Carol <span class="logo-highlight">Falconi</span></span>
+            </a>
+
+            <!-- Navegação Principal -->
+            <nav class="navbar-nav" role="navigation" aria-label="Menu principal">
+                <ul class="navbar-menu" id="navLinks">
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">
+                            <span class="nav-link-text">Sobre</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">
+                            <span class="nav-link-text">Serviços</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#how" class="nav-link">
+                            <span class="nav-link-text">Método</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#testimonials" class="nav-link">
+                            <span class="nav-link-text">Resultados</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- Botão CTA -->
+                <a href="#cta" class="nav-cta-btn">
+                    <span class="btn-text">Agendar Consulta</span>
+                    <span class="btn-icon" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </a>
+            </nav>
+
+            <!-- Toggle Menu Mobile -->
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Abrir menu de navegação" aria-expanded="false"
+                aria-controls="navLinks" type="button">
+                <span class="toggle-icon">
+                    <span class="bar bar-1"></span>
+                    <span class="bar bar-2"></span>
+                    <span class="bar bar-3"></span>
+                </span>
+                <span class="toggle-text">Menu</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ────────────────────────────────────────────────── -->
+    <!-- HERO SECTION -->
+    <!-- ────────────────────────────────────────────────── -->
+    <section id="hero" role="region" aria-label="Seção apresentação" class="hero-premium">
+        <!-- Background -->
+        <div class="hero-background" aria-hidden="true" style="background-image: url('assets/img/hero.jpg');">
+            <div class="hero-overlay"></div>
+            <div class="hero-glow-effect"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content-wrapper">
+                <div class="hero-badge" aria-label="Certificação: Personal Trainer Certificada">
+                    <span class="badge-pulse"></span> Personal Trainer Premium
+                </div>
+                
+                <h1 class="hero-headline">
+                    Transforme seu corpo.<br>
+                    <span class="text-gradient">Transforme sua vida.</span>
+                </h1>
+                
+                <p class="hero-subheadline">
+                    Treinos 100% personalizados, acompanhamento contínuo e uma metodologia comprovada para você alcançar resultados reais — com saúde, consistência e prazer.
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="https://wa.me/5531999999999?text=Olá%20Carol!%20Quero%20agendar%20minha%20consulta%20gratuita!" target="_blank" rel="noopener noreferrer" class="btn-primary-premium">
+                        Agendar Consultoria Grátis
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn-secondary-premium">
+                        Conheça o Método
+                    </a>
+                </div>
+
+                <div class="hero-metrics">
+                    <div class="metric-card glassmorphism">
+                        <div class="metric-value">500+</div>
+                        <div class="metric-label">Vidas Transformadas</div>
+                    </div>
+                    <div class="metric-card glassmorphism">
+                        <div class="metric-value">8+</div>
+                        <div class="metric-label">Anos de Expertise</div>
+                    </div>
+                    <div class="metric-card glassmorphism">
+                        <div class="metric-value">98%</div>
+                        <div class="metric-label">Resultados Alcançados</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────────────────────────────────────────────── -->
+    <!-- ABOUT SECTION -->
+    <!-- ────────────────────────────────────────────────── -->
+    <section id="about" role="region" aria-label="Seção Sobre">
+        <div class="about-image-wrap reveal">
+            <img src="assets/img/persona.jpg" alt="Carol Lima treinando aluno" width="560" height="700" loading="lazy"
+                style="width: 100%; max-width: 560px; height: auto; aspect-ratio: 560 / 700; object-fit: cover; object-position: center top;">
+            <div class="about-cert">
+                <strong>CREF 123456-G/MG</strong>
+                Conselho Regional<br>de Educação Física
+            </div>
+        </div>
+
+        <div class="about-content reveal">
+            <div class="section-tag"><i class="fas fa-star"></i> Sobre mim</div>
+
+            <h2 class="section-title">Mais do que treinos —<br><em>uma parceria de vida</em></h2>
+
+            <p class="section-body">
+                Sou Carol Lima, personal trainer com mais de 8 anos de experiência. Minha missão é ir além do físico:
+                quero que você conquiste confiança, energia e saúde duradoura através de um método humanizado e
+                comprovado.
+            </p>
+
+            <ul class="feature-list">
+                <li><i class="fas fa-graduation-cap"></i> Graduada em Educação Física — UFMG</li>
+                <li><i class="fas fa-certificate"></i> Pós-graduação em Fisiologia do Exercício</li>
+                <li><i class="fas fa-apple-alt"></i> Certificação em Nutrição Esportiva</li>
+                <li><i class="fas fa-dumbbell"></i> Especialista em Treinamento Funcional e Musculação</li>
+                <li><i class="fas fa-headset"></i> Atendimento presencial e online com suporte diário via WhatsApp</li>
+            </ul>
+
+            <a href="https://wa.me/5531999999999?text=Olá%20Carol!%20Quero%20saber%20mais%20sobre%20você!"
+                target="_blank" class="btn-primary" rel="noopener noreferrer" style="margin-top: 1rem;">
+                <i class="fab fa-whatsapp"></i> Conversar agora
+            </a>
+        </div>
+    </section>
+
+    <!-- ────────────────────────────────────────────────── -->
+    <!-- SERVICES SECTION -->
+    <!-- ────────────────────────────────────────────────── -->
+    <section id="services" role="region" aria-label="Seção Serviços">
+        <div class="section-tag"><i class="fas fa-list-check"></i> Programas</div>
+
+        <h2 class="section-title">Escolha seu <em>programa ideal</em></h2>
+
+        <p class="section-body">Cada plano é desenhado sob medida para seus objetivos, rotina e nível de condicionamento
+            físico.</p>
+
+        <div class="services-grid">
+            <div class="card reveal">
+                <div class="card-icon"><i class="fas fa-dumbbell"></i></div>
+                <h3 class="card-title">Treino Presencial</h3>
+                <p class="card-text">Sessões individuais ou em dupla, com periodização progressiva e acompanhamento
+                    técnico em tempo real para máxima evolução.</p>
+            </div>
+
+            <div class="card reveal">
+                <div class="card-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h3 class="card-title">Personal Online</h3>
+                <p class="card-text">Treinos personalizados no app, revisão de execução por vídeo e suporte diário via
+                    WhatsApp. Evolua de onde estiver.</p>
+
+            </div>
+
+            <div class="card reveal">
+                <div class="card-icon"><i class="fas fa-leaf"></i></div>
+                <h3 class="card-title">Consultoria Nutricional</h3>
+                <p class="card-text">Orientação alimentar alinhada ao seu treino e objetivos. Plano individualizado com
+                    reeducação alimentar sustentável.</p>
+            </div>
+
+            <div class="card reveal">
+                <div class="card-icon"><i class="fas fa-rocket"></i></div>
+                <h3 class="card-title">Transformação Total</h3>
+                <p class="card-text">Pacote completo: treino + nutrição + acompanhamento semCaroll. Para quem quer
+                    resultados acelerados com total suporte.</p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────────────────────────────────────────────── -->
+    <!-- HOW IT WORKS SECTION -->
+    <!-- ────────────────────────────────────────────────── -->
+    <section id="how" role="region" aria-label="Seção Como Funciona">
+        <div class="section-tag"><i class="fas fa-cogs"></i> Meu Método</div>
+
+        <h2 class="section-title">Como funciona o <em>processo</em></h2>
+
+        <div class="how-grid">
+            <div class="steps">
+                <div class="step active reveal">
+                    <div class="step-num">1</div>
+                    <div>
+                        <h4><i class="fas fa-video"></i> Consulta Gratuita</h4>
+                        <p>Conversamos sobre seus objetivos, histórico, rotina e expectativas. Sem compromisso — apenas
+                            conexão.</p>
+                    </div>
+                </div>
+
+                <div class="step reveal">
+                    <div class="step-num">2</div>
+                    <div>
+                        <h4><i class="fas fa-chart-line"></i> Avaliação Completa</h4>
+                        <p>Avaliação física, funcional e de composição corporal para entender de onde você parte.</p>
+                    </div>
+                </div>
+
+                <div class="step reveal">
+                    <div class="step-num">3</div>
+                    <div>
+                        <h4><i class="fas fa-clipboard"></i> Plano Personalizado</h4>
+                        <p>Criamos seu programa de treino e orientação nutricional 100% adaptados ao seu perfil e metas.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="step reveal">
+                    <div class="step-num">4</div>
+                    <div>
+                        <h4><i class="fas fa-trophy"></i> Execução e Evolução</h4>
+                        <p>Acompanhamento contínuo, ajustes regulares e celebração de cada conquista ao longo da
+                            jornada.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="how-visual reveal">
+                <div class="mockup-card">
+                    <div class="mockup-head">
+                        <div class="mockup-avatar"><i class="fas fa-dumbbell"></i></div>
+                        <div>
+                            <div class="mockup-title">Plano de Treino — SemCarol 4</div>
+                            <div class="mockup-sub">Atualizado hoje · 5 exercícios</div>
+                        </div>
+                    </div>
+                    <div class="mockup-bar">
+                        <div class="mockup-fill" style="width: 78%"></div>
+                    </div>
+                    <div style="font-size: 0.75rem; color: rgba(255, 255, 255, 0.4); margin-top: 0.3rem;">Progresso da
+                        semCarol: 78%</div>
+                </div>
+
+                <div class="mockup-card">
+                    <div class="mockup-head">
+                        <div class="mockup-avatar" style="background: linear-gradient(135deg, #c8a96e, #e8c98e)"><i class="fas fa-apple-alt"></i></div>
+                        <div>
+                            <div class="mockup-title">Acompanhamento Nutricional</div>
+                            <div class="mockup-sub">Déficit calórico ajustado <i class="fas fa-check"></i></div>
+                        </div>
+                    </div>
+                    <div class="mockup-bar">
+                        <div class="mockup-fill"
+                            style="width: 62%; background: linear-gradient(90deg, #c8a96e, #e8c98e)"></div>
+                    </div>
+                    <div style="font-size: 0.75rem; color: rgba(255, 255, 255, 0.4); margin-top: 0.3rem;">Meta diária:
+                        62% concluída</div>
+                </div>
+
+                <div class="mockup-card">
+                    <div class="mockup-head">
+                        <div class="mockup-avatar" style="background: linear-gradient(135deg, #2ecc71, #1abc9c)"><i class="fas fa-chart-line"></i></div>
+                        <div>
+                            <div class="mockup-title">Resultado do Mês</div>
+                            <div class="mockup-sub">Composição corporal <i class="fas fa-arrow-up"></i> melhora</div>
+                        </div>
+                    </div>
+                    <div style="font-size: 1.3rem; color: #2ecc71; font-weight: 700; margin-top: 0.5rem;">− 4,2 kg
+                        gordura · + 1,8 kg músculo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────────────────────────────────────────────── -->
+    <!-- TESTIMONIALS SECTION -->
+    <!-- ────────────────────────────────────────────────── -->
+    <section id="testimonials" role="region" aria-label="Seção Depoimentos">
+        <div class="testimonials-intro reveal">
+            <div>
+                <div class="section-tag"><i class="fas fa-star"></i> Resultados Reais</div>
+                <h2 class="section-title">O que meus alunos<br><em>dizem</em></h2>
+            </div>
+            <div>
+                <div class="stars">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <p style="font-size: 0.9rem; color: var(--body-text);">4.9 / 5.0 — mais de 200 avaliações</p>
+            </div>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card reveal">
+                <div class="quote">"</div>
+                <p class="testimonial-text">Em 6 meses com a Carol perdi 18 kg e finalmente aprendi a gostar de treinar.
+                    O
+                    acompanhamento dela vai muito além do físico — é motivação diária, ajuste contínuo e carinho de
+                    verdade.</p>
+                <div class="result-badge"><i class="fas fa-fire"></i> −18 kg em 6 meses</div>
+                <div class="testimonial-author" style="margin-top: 1.2rem">
+                    <img src="assets/img/depo1.jpg" alt="Foto do aluno" class="author-avatar">
+                    <div>
+                        <div class="author-name">Mariana Carol Fonseca</div>
+                        <div class="author-result">Aluna há 8 meses</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card reveal">
+                <div class="quote">"</div>
+                <p class="testimonial-text">Nunca achei que conseguiria me comprometer com treinos, mas o método da
+                    Carol
+                    é diferente. Ela entendeu minha rotina corrida e criou algo que realmente funciona para mim.
+                    Recomendo muito!</p>
+                <div class="result-badge"><i class="fas fa-muscle"></i> +8 kg massa muscular</div>
+                <div class="testimonial-author" style="margin-top: 1.2rem">
+                    <img src="assets/img/depo2.jpg" alt="Foto do aluno" class="author-avatar">
+                    <div>
+                        <div class="author-name">Rafael Cardoso</div>
+                        <div class="author-result">Aluno há 1 ano</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card reveal">
+                <div class="quote">"</div>
+                <p class="testimonial-text">Depois de dois filhos, pensei que meu corpo jamais seria o mesmo. A Carol
+                    não
+                    apenas me ajudou a recuperar minha forma, mas me ensinou a amar meu corpo em todas as fases.</p>
+                <div class="result-badge"><i class="fas fa-sparkles"></i> Transformação pós-parto</div>
+                <div class="testimonial-author" style="margin-top: 1.2rem">
+                    <img src="assets/img/depo3.jpg" alt="Foto do aluno" class="author-avatar">
+                    <div>
+                        <div class="author-name">Juli Larissa Santos</div>
+                        <div class="author-result">Aluna há 10 meses</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────────────────────────────────────────────── -->
+    <!-- CTA SECTION -->
+    <!-- ────────────────────────────────────────────────── -->
+    <section id="cta" role="region" aria-label="Seção Call to Action">
+        <div class="cta-content reveal">
+            <div class="section-tag"><i class="fas fa-rocket"></i> Comece agora</div>
+
+            <h2 class="section-title">Pronta para sua <em>transformação?</em></h2>
+
+            <p class="section-body">
+                Sua consulta inicial é completamente gratuita e sem compromisso. Vamos conversar sobre seus objetivos e
+                criar um plano feito só para você.
+            </p>
+
+            <div class="cta-form">
+                <input class="form-input" type="text" placeholder="Seu nome" aria-label="Nome">
+                <input class="form-input" type="tel" placeholder="Seu WhatsApp" aria-label="WhatsApp">
+            </div>
+
+            <a href="https://wa.me/5531999999999?text=Olá%20Carol!%20Tenho%20interesse%20em%20agendar%20minha%20consulta%20gratuita!"
+                target="_blank" class="btn-primary" style="font-size: 1.05rem; padding: 1.1rem 2.5rem;"
+                rel="noopener noreferrer">
+                <i class="fas fa-rocket"></i> Quero minha consulta grátis
+            </a>
+
+            <p class="cta-note" style="margin-top: 1.2rem">
+                <i class="fas fa-lock"></i> Sem cartão de crédito · Sem compromisso · 100% gratuita
+            </p>
+        </div>
+    </section>
+
+    <!-- ────────────────────────────────────────────────── -->
+    <!-- FOOTER -->
+    <!-- ────────────────────────────────────────────────── -->
+    <footer role="contentinfo">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="nav-logo" style="margin-bottom: 1rem; font-size: 1.3rem;">Carol<span>Lima</span></div>
+                <p>
+                    Transformando vidas através de treinos personalizados e metodologia comprovada. Sua jornada de
+                    mudança começa aqui.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h5><i class="fas fa-link"></i> Links</h5>
+                <ul>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#services">Serviços</a></li>
+                    <li><a href="#how">Método</a></li>
+                    <li><a href="#testimonials">Resultados</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h5><i class="fas fa-info-circle"></i> Legal</h5>
+                <ul>
+                    <li><a href="#">Política de Privacidade</a></li>
+                    <li><a href="#">Termos de Uso</a></li>
+                    <li><a href="#">Disclaimer</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h5><i class="fas fa-share-alt"></i> Conecte-se</h5>
+                <div class="social-links">
+                    <a href="https://instagram.com" title="Instagram" aria-label="Siga no Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://facebook.com" title="Facebook" aria-label="Siga no Facebook"><i
+                            class="fab fa-facebook"></i></a>
+                    <a href="https://youtube.com" title="YouTube" aria-label="Se inscreva no YouTube"><i
+                            class="fab fa-youtube"></i></a>
+                    <a href="https://tiktok.com" title="TikTok" aria-label="Siga no TikTok"><i
+                            class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Carol Lima | Personal Trainer. Todos os direitos reservados.</p>
+            <p>Desenvolvido com <i class="fas fa-heart" style="color: #c8a96e; margin: 0 0.25rem;"></i> por
+                CarolLima.com
+            </p>
+        </div>
+    </footer>
+
+    <!-- ────────────────────────────────────────────────── -->
+    <!-- SCROLL TO TOP BUTTON -->
+    <!-- ────────────────────────────────────────────────── -->
+    <a href="#" id="scrollToTop" aria-label="Voltar ao topo da página" title="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- ────────────────────────────────────────────────── -->
+    <!-- WHATSAPP FLOAT BUTTON -->
+    <!-- ────────────────────────────────────────────────── -->
+    <a href="https://wa.me/5531999999999?text=Olá%20Carol!%20Gostaria%20de%20agendar%20uma%20consulta!" class="wa-float"
+        title="Fale conosco no WhatsApp" aria-label="Contato WhatsApp" rel="noopener noreferrer" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ────────────────────────────────────────────────── -->
+    <!-- JAVASCRIPT -->
+    <!-- ────────────────────────────────────────────────── -->
+    <script src="assets/js/main.js" defer></script>
+
+</body>
+
+</html>

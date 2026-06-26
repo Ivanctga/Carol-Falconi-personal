@@ -1,0 +1,261 @@
+/* ────────────────────────────────────────────────────────────
+   BASE.CSS - Variáveis Globais, Reset e Estilos Fundamentais
+   ──────────────────────────────────────────────────────────── */
+
+/* ── COLOR PALETTE ── */
+:root {
+  /* Primary Colors */
+  --navy: #0d1b2a;
+  --steel: #1c3448;
+  --teal: #1a6b7c;
+  --aqua: #2bb4c8;
+
+  /* Neutral Colors */
+  --light: #e8f4f8;
+  --white: #ffffff;
+  --gray: #64748b;
+  --cream: #f5f0eb;
+  --accent: #c8a96e;
+
+  /* Text Colors */
+  --dark-text: #0f172a;
+  --body-text: #3a4a5c;
+
+  /* Social Colors */
+  --whatsapp: #25d366;
+
+  /* Typography */
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "DM Sans", sans-serif;
+
+  /* Spacing Scale */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  --spacing-2xl: 5rem;
+
+  /* Border Radius */
+  --radius-sm: 0.3rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-full: 2rem;
+  --radius-circle: 50%;
+
+  /* Transitions */
+  --transition-fast: 0.3s ease;
+  --transition-normal: 0.6s ease;
+  --transition-slow: 0.9s ease;
+
+  /* Z-Index Scale */
+  --z-base: 1;
+  --z-dropdown: 10;
+  --z-sticky: 100;
+  --z-fixed: 999;
+  --z-modal: 9999;
+
+  /* Shadow System */
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+/* ── CSS RESET ── */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--dark-text);
+  background: var(--white);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* ── TYPOGRAPHY ── */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+p {
+  margin-bottom: var(--spacing-md);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+/* ── LISTS ── */
+ul,
+ol {
+  list-style: none;
+}
+
+/* ── IMAGES ── */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ── FORMS ── */
+input,
+button,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input {
+  border: none;
+  outline: none;
+}
+
+/* ── FONT AWESOME ICONS ── */
+.fas,
+.far,
+.fab,
+.fa {
+  font-family:
+    "Font Awesome 6 Free", "Font Awesome 6 Brands", "FontAwesome", sans-serif !important;
+  font-weight: 900;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+  speak: never;
+  font-size: inherit;
+  color: inherit;
+}
+
+/* Garantir que ícones específicos funcionem */
+.fa-check-circle:before {
+  content: "\f058";
+}
+.fa-arrow-down:before {
+  content: "\f063";
+}
+.fa-star:before {
+  content: "\f005";
+}
+.fa-graduation-cap:before {
+  content: "\f19d";
+}
+.fa-certificate:before {
+  content: "\f0a3";
+}
+.fa-apple-alt:before {
+  content: "\f5d1";
+}
+.fa-dumbbell:before {
+  content: "\f44b";
+}
+.fa-headset:before {
+  content: "\f590";
+}
+.fa-list-check:before {
+  content: "\f0ae";
+}
+.fa-mobile-alt:before {
+  content: "\f3cd";
+}
+.fa-leaf:before {
+  content: "\f06c";
+}
+.fa-rocket:before {
+  content: "\f135";
+}
+.fa-cogs:before {
+  content: "\f085";
+}
+.fa-video:before {
+  content: "\f03d";
+}
+.fa-chart-line:before {
+  content: "\f201";
+}
+.fa-clipboard:before {
+  content: "\f328";
+}
+.fa-trophy:before {
+  content: "\f091";
+}
+.fa-arrow-up:before {
+  content: "\f062";
+}
+.fa-whatsapp:before {
+  content: "\f232";
+}
+
+/* ── UTILITY CLASSES ── */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+.section-padding {
+  padding: 7rem 8%;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.flex {
+  display: flex;
+}
+
+.grid {
+  display: grid;
+}
+
+/* ── SMOOTH SCROLLING ── */
+html.smooth-scroll {
+  scroll-behavior: smooth;
+}
+
+/* ── VISIBILITY ── */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

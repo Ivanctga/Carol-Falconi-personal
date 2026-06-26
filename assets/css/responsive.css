@@ -1,0 +1,534 @@
+/* ────────────────────────────────────────────────────────────
+   RESPONSIVE.CSS - Media Queries e Responsividade
+   ──────────────────────────────────────────────────────────── */
+
+/* ── TABLETS (900px) ── */
+@media (max-width: 900px) {
+  html {
+    font-size: 15px;
+  }
+
+  /* Navigation - Mobile Menu */
+  .navbar-toggle {
+    display: flex;
+  }
+
+  .navbar-nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: linear-gradient(180deg, var(--navy) 0%, var(--steel) 100%);
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 5rem 1.5rem 2rem;
+    gap: 0;
+    transition: right var(--transition-normal);
+    z-index: 999;
+    box-shadow: -4px 0 20px rgba(0, 0, 0, 0.4);
+  }
+
+  .navbar-nav.open {
+    right: 0;
+  }
+
+  .navbar-menu {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.25rem;
+  }
+
+  .nav-item {
+    width: 100%;
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+
+  .navbar-nav.open .nav-item {
+    animation: slideInLeft 0.4s ease forwards;
+  }
+
+  .navbar-nav.open .nav-item:nth-child(1) { animation-delay: 0.05s; }
+  .navbar-nav.open .nav-item:nth-child(2) { animation-delay: 0.1s; }
+  .navbar-nav.open .nav-item:nth-child(3) { animation-delay: 0.15s; }
+  .navbar-nav.open .nav-item:nth-child(4) { animation-delay: 0.2s; }
+
+  .nav-cta-btn {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+
+  .navbar-nav.open .nav-cta-btn {
+    animation: slideInLeft 0.4s ease forwards 0.25s;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 1rem 1.2rem;
+    font-size: 0.95rem;
+    border-radius: var(--radius-md);
+    border: 1px solid transparent;
+    transition: all var(--transition-fast);
+  }
+
+  .nav-link:hover {
+    background: rgba(43, 180, 200, 0.1);
+    border-color: rgba(43, 180, 200, 0.2);
+    padding-left: 1.5rem;
+  }
+
+  .nav-link::before {
+    display: none;
+  }
+
+  .nav-cta-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.9rem 1.5rem;
+    margin-top: 1rem;
+  }
+
+  /* Overlay quando menu está aberto */
+  .navbar-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+    z-index: 998;
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-fast);
+  }
+
+  .navbar-overlay.visible {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  /* Hero Section */
+  #hero.hero-premium {
+    min-height: auto;
+    padding-top: 100px;
+    padding-bottom: 60px;
+  }
+
+  .hero-glow-effect {
+    width: 100vw;
+    height: 100vw;
+  }
+
+  .hero-metrics {
+    gap: 1rem;
+  }
+
+  .metric-card.glassmorphism {
+    padding: 1.2rem 1.5rem;
+    min-width: 140px;
+    flex: 1;
+  }
+
+  /* About Section */
+  #about {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .about-image-wrap {
+    order: -1;
+  }
+
+  .about-image-wrap img {
+    height: 320px;
+  }
+
+  /* Services */
+  .services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+
+  /* How It Works */
+  .how-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .how-visual {
+    padding: 2rem;
+  }
+
+  /* Testimonials */
+  .testimonials-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  /* General */
+  section {
+    padding: 4rem 5%;
+  }
+
+  /* Scroll to Top */
+  #scrollToTop {
+    bottom: 5.5rem;
+    right: 1.5rem;
+    width: 45px;
+    height: 45px;
+  }
+
+  /* WhatsApp Float */
+  .wa-float {
+    bottom: 1.5rem;
+    right: 1.5rem;
+  }
+}
+
+/* ── MOBILE (580px) ── */
+@media (max-width: 580px) {
+  html {
+    font-size: 14px;
+  }
+
+  /* Navigation */
+  .navbar-container {
+    padding: 0.6rem 4%;
+  }
+
+  .logo-text {
+    font-size: 1.3rem;
+  }
+
+  .navbar-nav {
+    width: 85%;
+    max-width: 320px;
+  }
+
+  .nav-cta-btn .btn-icon {
+    display: none;
+  }
+
+  /* Hero */
+  #hero.hero-premium {
+    padding-top: 90px;
+    padding-bottom: 50px;
+  }
+
+  .hero-headline {
+    font-size: clamp(1.8rem, 6vw, 2.5rem);
+  }
+
+  .hero-subheadline {
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .btn-primary-premium,
+  .btn-secondary-premium {
+    width: 100%;
+  }
+
+  .hero-metrics {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .metric-card.glassmorphism {
+    width: 100%;
+  }
+
+  /* About */
+  .about-image-wrap img {
+    height: 280px;
+  }
+
+  .about-cert {
+    position: static;
+    display: inline-block;
+    margin-top: 1rem;
+  }
+
+  /* Services */
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .service-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .card-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
+  /* How It Works */
+  .steps {
+    gap: 0;
+  }
+
+  .step {
+    padding: 1rem 0;
+    padding-left: 1.5rem;
+    gap: 1rem;
+  }
+
+  .step-num {
+    left: -11px;
+    width: 22px;
+    height: 22px;
+    font-size: 0.6rem;
+  }
+
+  .step h4 {
+    font-size: 1rem;
+  }
+
+  .step p {
+    font-size: 0.85rem;
+  }
+
+  .mockup-card {
+    padding: 1rem;
+  }
+
+  .mockup-title {
+    font-size: 0.75rem;
+  }
+
+  .mockup-sub {
+    font-size: 0.65rem;
+  }
+
+  /* Testimonials */
+  .testimonials-intro {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonial-card {
+    padding: 1.5rem;
+  }
+
+  .quote {
+    font-size: 2rem;
+  }
+
+  .testimonial-text {
+    font-size: 0.9rem;
+  }
+
+  /* CTA */
+  .cta-form {
+    flex-direction: column;
+    max-width: 100%;
+  }
+
+  .form-input {
+    min-width: auto;
+    width: 100%;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* Section Tags */
+  .section-tag {
+    font-size: 0.7rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+  }
+
+  .section-body {
+    font-size: 1rem;
+  }
+
+  /* General */
+  section {
+    padding: 3rem 4%;
+  }
+
+  /* Scroll to Top */
+  #scrollToTop {
+    bottom: 5rem;
+    right: 1rem;
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  /* WhatsApp Float */
+  .wa-float {
+    width: 50px;
+    height: 50px;
+    bottom: 1rem;
+    right: 1rem;
+    font-size: 1.4rem;
+  }
+
+  .wa-float::before {
+    right: 60px;
+    font-size: 0.7rem;
+  }
+
+  /* Feature List */
+  .feature-list li {
+    font-size: 0.9rem;
+    gap: 0.6rem;
+  }
+
+  /* Cards */
+  .card {
+    padding: 1.5rem 1.2rem;
+  }
+
+  .card-icon {
+    margin-bottom: 1rem;
+  }
+
+  .card-title {
+    font-size: 1.1rem;
+  }
+
+  .card-text {
+    font-size: 0.85rem;
+  }
+}
+
+/* ── EXTRA SMALL (360px) ── */
+@media (max-width: 360px) {
+  html {
+    font-size: 13px;
+  }
+
+  .hero-headline {
+    font-size: clamp(1.5rem, 4vw, 2.2rem);
+  }
+
+  .section-title {
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    padding: 0.75rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  section {
+    padding: 2rem 3%;
+  }
+
+  nav {
+    padding: 0.8rem 3%;
+  }
+
+  .nav-logo {
+    font-size: 1rem;
+  }
+}
+
+/* ── HIGH RESOLUTION (min-width 1600px) ── */
+@media (min-width: 1600px) {
+  html {
+    font-size: 18px;
+  }
+
+  section {
+    padding: 8rem 10%;
+  }
+
+  .container {
+    max-width: 1400px;
+  }
+}
+
+/* ── LANDSCAPE MODE ── */
+@media (max-height: 600px) and (orientation: landscape) {
+  #hero.hero-premium {
+    min-height: auto;
+    padding-top: 80px;
+  }
+
+  .hero-actions {
+    margin-bottom: 2rem;
+  }
+
+  section {
+    padding: 4rem 8%;
+  }
+}
+
+/* ── PRINT STYLES ── */
+@media print {
+  nav,
+  #scrollToTop,
+  .wa-float {
+    display: none;
+  }
+
+  section {
+    page-break-inside: avoid;
+    padding: 2rem;
+  }
+
+  body {
+    background: white;
+  }
+}
+
+/* ── PREFERS REDUCED MOTION ── */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ── DARK MODE (OPCIONAL) ── */
+@media (prefers-color-scheme: dark) {
+  /* Se quiser adicionar suporte a modo escuro no futuro */
+}
+
+/* ── HIGH CONTRAST MODE ── */
+@media (prefers-contrast: more) {
+  :root {
+    --navy: #000a1a;
+    --dark-text: #000000;
+  }
+
+  body {
+    border: 2px solid var(--dark-text);
+  }
+}
